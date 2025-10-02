@@ -1,0 +1,9 @@
+
+.card{display:flex; flex-direction:column; gap:.75rem}
+.imgWrap{width:100%; aspect-ratio: 16/10; background:#0b1220; border:1px dashed var(--border); border-radius:12px; overflow:hidden; display:flex; align-items:center; justify-content:center}
+img{width:100%; height:100%; object-fit:cover}
+.placeholder{color:var(--muted); font-size:.9rem}
+.body{display:flex; flex-direction:column; gap:.5rem}
+.titleRow{display:flex; align-items:center; justify-content:space-between; gap:.5rem}
+.meta{display:flex; flex-wrap:wrap; gap:.5rem}
+.actions{display:flex; gap:.5rem; margin-top:.5rem}

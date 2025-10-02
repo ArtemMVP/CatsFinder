@@ -1,0 +1,5 @@
+
+.nav{ display:flex; gap:.5rem; align-items:center; }
+.link{ padding:.4rem .6rem; border-radius:10px; color:var(--muted) }
+.active{ background:#0b1220; color:#fff; border:1px solid var(--border) }
+.ghost{ background:transparent; border:1px solid var(--border) }
